@@ -1,4 +1,4 @@
-package pe.edu.upeu.pharmamobile.domain.presentation.cliente
+package pe.edu.upeu.pharmamobile.presentation.cliente
 
 private val EMAIL_REGEX = Regex("^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$")
 private val TELEFONO_REGEX = Regex("^[0-9]{6,9}$")

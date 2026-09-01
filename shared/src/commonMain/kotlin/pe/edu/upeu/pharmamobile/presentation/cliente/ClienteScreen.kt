@@ -1,4 +1,4 @@
-package pe.edu.upeu.pharmamobile.domain.presentation.cliente
+package pe.edu.upeu.pharmamobile.presentation.cliente
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
